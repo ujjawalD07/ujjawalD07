@@ -1,25 +1,17 @@
 ![MasterHead](https://i0.wp.com/www.smerin.com/static/565c8b3670db248e0bdc848176270d6a/9397f/websites-banner.jpg)
 <h1 align="center">Hi 👋, I'm Ujjawal Dwivedi</h1>
-<h3 align="center">Full stack developer | Machine learning enthusiast | Competitive coder</h3>
+<h3 align="center">Full stack developer | Machine learning enthusiast | Open Source contributor</h3>
 <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/69011963/137184767-79a13ec7-1bb3-4341-a6da-3a149c9c159a.gif"
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ujjawald07&label=Profile%20views&color=0e75b6&style=flat" alt="ujjawald07" /> </p>
 
 <p align="left"> <a href="https://twitter.com/ujjawald07" target="blank"><img src="https://img.shields.io/twitter/follow/ujjawald07?logo=twitter&style=for-the-badge" alt="ujjawald07" /></a> </p>
 
-- 🔭 I’m currently working on **Chat app using socket.io**
-
-- 👯 I’m looking to collaborate on **MERN development**
-
 - 🤝 I’m looking for help with **Open source contribution**
 
 - 👨‍💻 Here's my portfolio website [https://ujjawald07.github.io/Portfolio/#/home][https://ujjawald07.github.io/Portfolio/#/home](https://ujjawald07.github.io/Portfolio/#/home)
 
-- 💬 Ask me about **React, NodeJS, MongoDB, ExpressJS**
-
 - 📫 How to reach me **ujjawal64ud@gmail.com**
-
-- 📄 My resume [https://docs.google.com/document/d/1mM2Gon2LsI9RF0UXePG4dox_Xx5_Cn913vxvcn6_esg/edit?usp=sharing](https://drive.google.com/file/d/1dUHuYZ3o6PgFaU9XRnWi7cfBWUlcClaf/view?pli=1)
 
 - ⚡ Fun fact **I turn coffee into applications**
 
@@ -27,8 +19,6 @@
 <p align="left">
 <a href="https://twitter.com/ujjawald07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ujjawald07" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/ujjawal-dwivedi-23b5ba212/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ujjawal-dwivedi-23b5ba212/" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/chandelerbing7" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="chandelerbing7" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/ujjawal_07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ujjawal_07" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
