@@ -1,31 +1,51 @@
-![MasterHead](https://i0.wp.com/www.smerin.com/static/565c8b3670db248e0bdc848176270d6a/9397f/websites-banner.jpg)
-<h1 align="center">Hi 👋, I'm Ujjawal Dwivedi</h1>
-<h3 align="center">Full stack developer | Machine learning enthusiast | Open Source contributor</h3>
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/69011963/137184767-79a13ec7-1bb3-4341-a6da-3a149c9c159a.gif"
+<div align="center">
+
+# Ujjawal Dwivedi
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ujjawald07&label=Profile%20views&color=0e75b6&style=flat" alt="ujjawald07" /> </p>
 
-<p align="left"> <a href="https://twitter.com/ujjawald07" target="blank"><img src="https://img.shields.io/twitter/follow/ujjawald07?logo=twitter&style=for-the-badge" alt="ujjawald07" /></a> </p>
 
-- 🤝 I’m looking for help with **Open source contribution**
+### Product Engineer | DevOps Workflow | Backend Automation
 
-- 👨‍💻 Here's my portfolio website [https://ujjawald07.github.io/Portfolio/#/home][https://ujjawald07.github.io/Portfolio/#/home](https://ujjawald07.github.io/Portfolio/#/home)
+Product Engineer with 1.5+ years of experience building and maintaining telecom charging systems, backend services, and Python automation tools. I work across C, Python, Diameter, and Cassandra, with a focus on reliable data processing and faster engineering workflows.
 
-- 📫 How to reach me **ujjawal64ud@gmail.com**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ujjawal-dwivedi-23b5ba212/) &nbsp; [![Email](https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ujjawal64ud@gmail.com) &nbsp; [![Resume](https://img.shields.io/badge/Resume-555555?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](wait for it)
 
-- ⚡ Fun fact **I turn coffee into applications**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ujjawald07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ujjawald07" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/ujjawal-dwivedi-23b5ba212/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ujjawal-dwivedi-23b5ba212/" height="30" width="40" /></a>
-</p>
+## What I do
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
+- Maintain CDF charging functions and Rf interface processing for Diameter accounting requests.
+- Parse Diameter headers and AVPs in C, and persist charging records in Cassandra.
+- Build Python tools for Diameter traffic generation, protocol testing, and engineering automation.
+- Develop backend APIs and performance monitoring tools for telecom systems.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ujjawald07&show_icons=true&locale=en&layout=compact" alt="ujjawald07" /></p>
+## Experience
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ujjawald07&show_icons=true&locale=en" alt="ujjawald07" /></p>
+**Product Engineer, 4G-CDOT · Tata Consultancy Services**  
+*September 2025 – Present · Gurugram, India*
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ujjawald07&" alt="ujjawald07" /></p>
+- Maintain and optimize CDF code for offline charging and Diameter ACR processing.
+- Build a Python Diameter traffic generator and local test server to validate complex ACR messages end to end.
+- Handle Diameter packet parsing in C and charging record persistence in Cassandra.
+
+
+## Technologies & Tools
+
+![Tech Stack](https://skillicons.dev/icons?i=python,linux,javascript,cpp,java,ubuntu,docker,kubernetes,jenkins,mysql,mongodb,react&perline=6)
+
+
+**Languages:** JavaScript, Python, C/C++  
+
+**Backend:** NodeJS, Flask, FastAPI  
+
+**Data and analysis:** Cassandra, Pandas, NumPy, Matplotlib, Plotly, SQL, MongoDB
+
+**Systems and tools:** Claude, Antigravity, Codex, Ubuntu, Docker Compose, Kubernetes, Prometheus, Postman, VS Code, Vim, GitHub Copilot
+
+
+
+## GitHub Activity
+
+<table> <tr> <td width="50%"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjawalD07&layout=compact&theme=github_dark&hide_border=true" width="100%" /> </td> <td width="50%"> <img src="https://github-readme-stats.vercel.app/api?username=ujjawalD07&show_icons=true&theme=github_dark&hide_border=true" width="100%" /> </td> </tr> <tr> <td colspan="2" align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=ujjawalD07&theme=github-dark-blue&hide_border=true" width="75%" /> </td> </tr> </table>
+
